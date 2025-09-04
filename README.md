@@ -1,5 +1,5 @@
-# AppsForGood
-AFG Project for Spring 2023
+# Buzzwords
+Increasing news literacy, one definition at a time.
 by Alex Chen, Thomas Park, and Shivani Parmar
 
 ## Getting Started
